@@ -3,9 +3,8 @@ module github.com/suhlig/gosmos
 go 1.26.9
 
 require (
-	github.com/google/go-github/v93 v93.0.0
-	github.com/google/go-github/v93 v93.0.0
-	github.com/ulikunitz/xz v0.5.15
+	github.com/google/go-github/v84 v84.0.0
+	github.com/ulikunitz/xz v0.5.18
 	golang.org/x/sync v0.20.0
 )
 
