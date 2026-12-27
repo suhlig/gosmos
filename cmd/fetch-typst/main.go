@@ -31,7 +31,11 @@ func mainE(ctx context.Context, args ...string) error {
 		return err
 	}
 
-	fetcher := typst.NewFetcher(typstVersion)
+	fetcher, err := typst.NewFetcher(typstVersion)
+
+	if err != nil {
+		return err
+	}
 
 	g, ctx := errgroup.WithContext(ctx)
 
