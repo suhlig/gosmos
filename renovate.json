@@ -13,7 +13,7 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "matchManagers": ["gomod"],
@@ -27,7 +27,7 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "matchDatasources": ["npm"],
@@ -41,7 +41,7 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "matchManagers": ["github-actions"],
@@ -55,7 +55,7 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "matchManagers": ["pre-commit"],
@@ -69,7 +69,7 @@
       "minimumReleaseAge": "3 days",
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "matchDatasources": ["github-releases"],
@@ -88,7 +88,7 @@
       "matchUpdateTypes": ["digest"],
       "automerge": true,
       "automergeType": "pr",
-      "platformAutomerge": true
+      "platformAutomerge": false
     },
     {
       "description": "Assign digest and pin updates so a failing one reaches a human. Renovate skips the assignment while an automerge-enabled PR is green (assignAutomerge defaults to false), and adds it when checks fail.",
