@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/google/go-github/v84/github"
+	"github.com/google/go-github/v93/github"
 	"github.com/ulikunitz/xz"
 )
 
@@ -23,13 +23,17 @@ type Fetcher struct {
 	ghClient *github.Client
 }
 
-func NewFetcher(version string) *Fetcher {
-	client := github.NewClient(nil)
+func NewFetcher(version string) (*Fetcher, error) {
+	client, err := github.NewClient()
+
+	if err != nil {
+		return nil, err
+	}
 
 	return &Fetcher{
 		version:  version,
 		ghClient: client,
-	}
+	}, nil
 }
 
 func (f Fetcher) Fetch(ctx context.Context, platform Platform) ([]byte, error) {
